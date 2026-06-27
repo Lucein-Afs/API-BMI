@@ -27,7 +27,7 @@ app.use(cors())
     }
 
     res.json({
-        "bmi": bmi,
+        "bmi": bmi.toFixed(2),
         "result": result
     });
 })
